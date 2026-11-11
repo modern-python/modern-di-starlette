@@ -149,6 +149,8 @@ The middleware still opens and closes a child container for every connection. Th
 - [PyPI](https://pypi.org/project/modern-di-starlette)
 - [License](https://github.com/modern-python/modern-di-starlette/blob/main/LICENSE)
 
+If this project saves you time, consider giving it a star on GitHub.
+
 ## Part of `modern-python`
 
 Built on [`modern-di`](https://github.com/modern-python/modern-di), a dependency-injection framework with an IoC container and scopes.
